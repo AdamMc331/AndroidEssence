@@ -6,7 +6,46 @@
     <description>Recent content in Posts on Android Essence</description>
     <generator>Hugo -- gohugo.io</generator>
     <language>en-us</language>
-    <lastBuildDate>Tue, 02 Sep 2025 00:00:00 +0000</lastBuildDate><atom:link href="http://localhost:1313/posts/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Tue, 15 Dec 2026 00:00:00 +0000</lastBuildDate><atom:link href="http://localhost:1313/posts/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Building A Custom Android Launcher</title>
+      <link>http://localhost:1313/building-custom-launcher/</link>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+      
+      <guid>http://localhost:1313/building-custom-launcher/</guid>
+      
+      <description>&lt;p&gt;I&amp;rsquo;ve always been inspired by the variety of custom Android launchers (an application that serves as a custom home screen) that have been made over the years. For a long time I was a big user of &lt;a href=&#34;https://novalauncher.com&#34;&gt;Nova Launcher&lt;/a&gt;. Today, I&amp;rsquo;m very happy with the built in Pixel Launcher, but community built launchers have always provided a level of customization that can be very exciting, and one of the aspects that drew me to Android as a platform in the first place.&lt;/p&gt;</description>
+      
+    </item>
+    
+    <item>
+      <title>Leave Me Behind</title>
+      <link>http://localhost:1313/leave-me-behind/</link>
+      <pubDate>Sun, 17 May 2026 00:00:00 +0000</pubDate>
+      
+      <guid>http://localhost:1313/leave-me-behind/</guid>
+      
+      <description>&lt;blockquote&gt;
+&lt;p&gt;“If you don’t learn how to use AI, you’re going to be left behind.”&lt;/p&gt;&lt;/blockquote&gt;
+&lt;p&gt;So leave me behind.&lt;/p&gt;
+&lt;hr&gt;
+&lt;p&gt;I learned to build Android applications in 2014. I was in college taking a Java programming class, when a classmate shared a free online course to learn Android development. The goal was short: build a todo list app with local storage.&lt;/p&gt;
+&lt;p&gt;When I completed the minimum requirements, I unplugged my phone from my laptop and went over to my parents to show them what I built. I often refer to this as my “lightbulb moment”. Here in my hands was a real, tangible piece of software that I built and could interact with. It wasn’t the first time I programmed something, but it was the first time I had an application on a device that I could carry over and show someone. The app lived in my pocket, always available when I needed it, to help me stay organized and productive.&lt;/p&gt;</description>
+      
+    </item>
+    
+    <item>
+      <title>Managing Multi Table Inserts With Room</title>
+      <link>http://localhost:1313/multi-table-inserts/</link>
+      <pubDate>Sat, 25 Apr 2026 00:00:00 +0000</pubDate>
+      
+      <guid>http://localhost:1313/multi-table-inserts/</guid>
+      
+      <description>&lt;p&gt;A properly relational database may have a type that appears referenced multiple times. In my &lt;a href=&#34;https://github.com/AdamMc331/SpaceNerd&#34;&gt;SpaceNerd&lt;/a&gt; playground app, that is the Country object. An Agency has a country, and an Agency is a dependency of a Launch, of a Space Station, and likely more types to come.&lt;/p&gt;
+&lt;p&gt;How do I enforce that any time I insert an Agency, I also insert the Countries associated with it? That&amp;rsquo;s what this blog post sets out to explore, and the answer is much simpler than I thought when I started.&lt;/p&gt;</description>
+      
+    </item>
+    
     <item>
       <title>Reflecting On A Decade Of Content Creation</title>
       <link>http://localhost:1313/reflecting-on-a-decade/</link>
