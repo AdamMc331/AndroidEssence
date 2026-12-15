@@ -6,7 +6,18 @@
     <description>Recent content in Posts on Android Essence</description>
     <generator>Hugo -- gohugo.io</generator>
     <language>en-us</language>
-    <lastBuildDate>Wed, 16 Dec 2026 00:00:00 +0000</lastBuildDate><atom:link href="http://localhost:1313/posts/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Tue, 15 Dec 2026 00:00:00 +0000</lastBuildDate><atom:link href="http://localhost:1313/posts/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Building A Custom Android Launcher</title>
+      <link>http://localhost:1313/building-custom-launcher/</link>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+      
+      <guid>http://localhost:1313/building-custom-launcher/</guid>
+      
+      <description>&lt;p&gt;I&amp;rsquo;ve always been inspired by the variety of custom Android launchers (an application that serves as a custom home screen) that have been made over the years. For a long time I was a big user of &lt;a href=&#34;https://novalauncher.com&#34;&gt;Nova Launcher&lt;/a&gt;. Today, I&amp;rsquo;m very happy with the built in Pixel Launcher, but community built launchers have always provided a level of customization that can be very exciting, and one of the aspects that drew me to Android as a platform in the first place.&lt;/p&gt;</description>
+      
+    </item>
+    
     <item>
       <title>Leave Me Behind</title>
       <link>http://localhost:1313/leave-me-behind/</link>

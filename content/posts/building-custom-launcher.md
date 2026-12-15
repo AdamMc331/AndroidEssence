@@ -36,7 +36,9 @@ class MainActivity : ComponentActivity() {
 }
 ```
 
-This will render a blank screen with our sample text!
+This will render a blank screen with our sample text:
+
+![Hello Launcher Image](/launcher/first-run.png)
 
 Pressing back on your device will send you right back to the home screen, though. Since we want this app to _be_ the home screen, we need to modify our AndroidManifest.xml file. 
 
@@ -68,6 +70,8 @@ We can keep these two values, as both still apply to our launcher application, b
 [category.DEFAULT](https://developer.android.com/reference/kotlin/android/content/Intent#CATEGORY_DEFAULT:kotlin.String) means this activity is what we land on when the user takes a default action (the center button on button navigation, or swiping up on gesture navigation). [category.HOME](https://developer.android.com/reference/kotlin/android/content/Intent#CATEGORY_HOME:kotlin.String) allows you to set this as the activity that is launched when the device boots.
 
 If we run our app again, we'll see the same UI, but now we can go into the system settings in our device and see that we can change the default home application:
+
+![Launcher Selection Image](/launcher/launcher-select.png)
 
 Now, any time we press the home button, we'll see our new launcher! 
 
@@ -108,6 +112,8 @@ Then, apply that to our activity in `AndroidManifest.xml`:
 ```
 
 Finally, our launcher is starting to look like a natural home screen!
+
+![Transparent Launcher Images](/launcher/transparent-launcher.png)
 
 
 # Functionality
@@ -261,6 +267,8 @@ override fun onCreate(savedInstanceState: Bundle?) {
 }
 ```
 
+![App Drawer Image](/launcher/app-drawer.png)
+
 (Don't judge all of my [LeakCanaries](https://square.github.io/leakcanary/)!)
 
 ## Launching Apps
@@ -278,6 +286,8 @@ fun launchApp(app: App) {
 # Wrap Up
 
 Congratulations! At this point, you've built your own working custom Android launcher. All that's left now is to give it whatever functionality you desire. A simple exercise is that instead of rendering an AppDrawer from the start, you could put a blank home screen with the date and time and have the AppDrawer appear when you swipe up, like this:
+
+![Pager Gif](/launcher/pager.gif)
 
 If you'd like to see how that can be implemented, check out the [LauncherSample on GitHub](https://github.com/AdamMc331/LauncherSample)!
 
