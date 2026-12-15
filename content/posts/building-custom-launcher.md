@@ -275,8 +275,10 @@ fun launchApp(app: App) {
 }
 ```
 
-## Wrap Up
+# Wrap Up
 
 Congratulations! At this point, you've built your own working custom Android launcher. All that's left now is to give it whatever functionality you desire. A simple exercise is that instead of rendering an AppDrawer from the start, you could put a blank home screen with the date and time and have the AppDrawer appear when you swipe up, like this:
 
 If you'd like to see how that can be implemented, check out the [LauncherSample on GitHub](https://github.com/AdamMc331/LauncherSample)!
+
+There's a whole world of features to explore now: Refreshing the app list as apps are installed or removed; Supporting a dock or ability to add apps to the home screen; Supporting long press or other gestures for system shortcuts, app info, and quick uninstalls. Whatever it may be that you want, you now have the skills to make your own device whatever you want it to be.
