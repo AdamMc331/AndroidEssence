@@ -4,7 +4,7 @@ draft = false
 title = 'Managing Installed Apps For Android Launchers'
 +++
 
-In a recent post, I wrote about [building a custom Android launcher](/building-custom-launcher). In that post, I wrote about using an intent filter to request the installed apps:
+In a recent post, I wrote about [building a custom Android launcher](/building-custom-launcher). In that post, we used an intent filter to request the installed apps from the package manager:
 
 ```kotlin
 val installedApps = context.packageManager.queryIntentActivities(
@@ -23,7 +23,11 @@ This class provides a lot of capabilities, but we'll step through some of the on
 You'll notice in the docs that LauncherApps has no public constructor. You'll have to request it as a system service from a `Context` entity:
 
 ```kotlin
+// Request by string
 private val launcherApps = context.getSystemService(Context.LAUNCHER_APPS_SERVICE) as LauncherApps
+
+// Or use the androidx utility that requests system servies in a typesafe manner
+private val launcherApps = requireNotNull(context.getSystemService<LauncherApps>())
 ```
 
 ## Retrieving profiles
@@ -70,8 +74,8 @@ private fun getAppsForUserHandle(
 ): List<App> {
     return launcherApps
         .getActivityList(
-            null,
-            userHandle,
+            /* packageName = */ null,
+            /* user = */ profile.userHandle,
         ).asSequence()
         .filter { launcherActivityInfo ->
             launcherActivityInfo.activityInfo.packageName != selfPackageName
@@ -161,3 +165,5 @@ Now we have a launcher that shows personal and work apps!
 ![Work Profile Video](/launcher/workprofile.gif)
 
 You can see a full sample of this change via PR on my personal project on [GitHub](https://github.com/AdamMc331/McLauncher/pull/23). 
+
+This has lead me down a couple more rabbit holes - what about [app shortcuts](https://developer.android.com/develop/ui/compose/system/shortcuts)? What about pausing work profile apps? Those topics and more launcher utilities to come in 2027. Happy New Year!
