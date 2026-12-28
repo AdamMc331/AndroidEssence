@@ -66,7 +66,7 @@ return when (info?.userType) {
 
 ## Retrieving apps by profile
 
-Once we have a list of available profiles, we can request a list of apps using that user handle:
+Once we have a list of available profiles, we can request a list of apps per user handle:
 
 ```kotlin
 private fun getAppsForUserHandle(
