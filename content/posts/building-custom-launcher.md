@@ -122,6 +122,8 @@ This is all great, but if we set this as our home application now, we can't real
 
 ## Getting Apps
 
+> Disclaimer: This section was kept for posterity, but I've since learned of a new approach covered in [Managing Installed Apps For Android Launchers](/managing-installed-apps).
+
 Earlier, we mentioned that `android.intent.category.LAUNCHER` was used for apps that should appear in the top level launcher. So let's use that intent filter to query the `PackageManager` for applications with the `MAIN` action and the `LAUNCHER` category:
 
 ```kotlin
